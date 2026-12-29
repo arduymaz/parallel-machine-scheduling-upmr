@@ -66,9 +66,10 @@ Keep `scheduler.py` and `workshop.accdb` in the same folder, and close `result.x
 
 To try another scenario, change the values in the Access tables, save, and run the program again.
 
-## Note on the data
+## Notes
 
 The data is illustrative. It does not come from a real plant.
+AI tools were used as an aid during development.
 
 ## Reference
 
