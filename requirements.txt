@@ -1,0 +1,3 @@
+pyodbc
+pulp<4
+openpyxl
